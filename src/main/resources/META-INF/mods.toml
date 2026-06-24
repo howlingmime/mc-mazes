@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[dependencies.mcmazes]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47.2.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.mcmazes]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[mods]]
+modId="mcmazes"
+version="1.0.0"
+displayName="MC Mazes"
+description='''
+Generates Minotaur labyrinths, Church labyrinths, Egyptian pyramid mazes,
+hedge mazes, cavern mazes, and Celtic knot labyrinths — complete with
+teleporters, boss rooms, and hidden treasure.
+
+Use /maze generate <type> [width] [height] [seed]
+Types: minotaur, church, egyptian, hedge, cavern, celtic
+'''
